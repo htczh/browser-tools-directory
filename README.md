@@ -21,7 +21,7 @@ A maintained index of browser-based tools published by HTCZH. Availability and a
 
 ## AI speech and audio
 
-- [SpeechGen AI](https://speechgenai.net/) — convert English or Chinese text into natural speech with built-in or authorized cloned voices, speed control, and MP3 or WAV downloads.
+- [SpeechGen AI speech generator](https://speechgenai.net/) — convert English or Chinese text into natural speech with built-in or authorized cloned voices, speed control, and MP3 or WAV downloads.
 
 ## Disclosure
 
