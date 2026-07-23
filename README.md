@@ -1,6 +1,6 @@
 # HTCZH Browser Tools Directory
 
-A maintained index of free browser-based image and file utilities published by HTCZH. The listed core tools can be used without creating an account.
+A maintained index of browser-based tools published by HTCZH. Availability and account requirements are described per entry.
 
 ## Image compression
 
@@ -18,6 +18,10 @@ A maintained index of free browser-based image and file utilities published by H
 ## Video
 
 - [Video Compressor to 20MB](https://imagecompressortokb.com/video-compressor-to-20mb) — compress compatible video files locally with browser-based processing.
+
+## AI speech and audio
+
+- [SpeechGen AI](https://speechgenai.net/) — convert English or Chinese text into natural speech with built-in or authorized cloned voices, speed control, and MP3 or WAV downloads.
 
 ## Disclosure
 
