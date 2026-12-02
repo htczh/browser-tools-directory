@@ -23,6 +23,10 @@ A maintained index of browser-based tools published by HTCZH. Availability and a
 
 - [SpeechGen AI speech generator](https://speechgenai.net/) — convert English or Chinese text into natural speech with built-in or authorized cloned voices, speed control, and MP3 or WAV downloads.
 
+## Holiday and seasonal tools
+
+- [Advent Calendar Doors](https://adventcalendardoors.com/) — create a free 24-door or custom 3-24 day collaborative online advent calendar with server-side timezone door locks and no sign-up required.
+
 ## Disclosure
 
-This is an official HTCZH product directory, not an independent review or ranking site. Descriptions are limited to publicly verifiable product behavior. Last checked: 2026-07-23.
+This is an official HTCZH product directory, not an independent review or ranking site. Descriptions are limited to publicly verifiable product behavior. Last checked: 2026-12-02.
